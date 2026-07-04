@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hola, soy Bastián Contreras
 
-<!--
-**Bvsnn/Bvsnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería en Ejecución en Computación e Informática (UCM)
 
-Here are some ideas to get you started:
+💻 Me enfoco en el desarrollo de software y la creación de proyectos prácticos que refuercen mis habilidades en programación.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologías
+- C / C++
+- JavaScript
+- Python
+- HTML / CSS
+- Git & GitHub
+
+---
+
+## 🧠 Actualmente aprendiendo
+- Desarrollo web moderno
+- Estructuras de datos y algoritmos
+- Buenas prácticas de programación
+- Desarrollo de proyectos reales
+
+---
+
+## 📊 Estadísticas
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bvsnn&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Bvsnn&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Contacto
+- GitHub: github.com/Bvsnn
+- Email: bastian.contreras.02@alumnos.ucm.cl
