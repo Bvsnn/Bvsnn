@@ -23,12 +23,6 @@
 
 ---
 
-## 📊 Estadísticas
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bvsnn&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Bvsnn&layout=compact&theme=tokyonight)
-
----
-
 ## 📫 Contacto
 - GitHub: github.com/Bvsnn
 - Email: bastian.contreras.02@alumnos.ucm.cl
