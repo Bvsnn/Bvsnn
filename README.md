@@ -26,3 +26,4 @@
 ## 📫 Contacto
 - GitHub: github.com/Bvsnn
 - Email: bastian.contreras.02@alumnos.ucm.cl
+- LinkedIn: https://www.linkedin.com/in/bastián-contreras-quilodrán-8718133a8/
