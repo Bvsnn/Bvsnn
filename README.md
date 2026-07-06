@@ -7,16 +7,14 @@
 ---
 
 ## 🚀 Tecnologías
-- C / C++
+- C
 - JavaScript
-- Python
-- HTML / CSS
 - Git & GitHub
 
 ---
 
 ## 🧠 Actualmente aprendiendo
-- Desarrollo web moderno
+- Desarrollo de apps
 - Estructuras de datos y algoritmos
 - Buenas prácticas de programación
 - Desarrollo de proyectos reales
